@@ -1,0 +1,291 @@
+[gd_scene load_steps=2 format=3 uid="uid://db5rsi1xy1wta"]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_crumf"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_crumf")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 0.972549, 0.984314, 1)
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 16
+
+[node name="RootColumn" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="HeaderPanel" type="PanelContainer" parent="Margin/RootColumn"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HeaderPadding" type="MarginContainer" parent="Margin/RootColumn/HeaderPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 14
+
+[node name="HeaderRow" type="HBoxContainer" parent="Margin/RootColumn/HeaderPanel/HeaderPadding"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleBlock" type="VBoxContainer" parent="Margin/RootColumn/HeaderPanel/HeaderPadding/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TitleLabel" type="Label" parent="Margin/RootColumn/HeaderPanel/HeaderPadding/HeaderRow/TitleBlock"]
+layout_mode = 2
+text = "Tiny Care"
+
+[node name="SubtitleLabel" type="Label" parent="Margin/RootColumn/HeaderPanel/HeaderPadding/HeaderRow/TitleBlock"]
+layout_mode = 2
+text = "Watch your little one grow with gentle care."
+
+[node name="StageBadge" type="Label" parent="Margin/RootColumn/HeaderPanel/HeaderPadding/HeaderRow"]
+layout_mode = 2
+text = "Stage: Newborn"
+
+[node name="ClockBlock" type="VBoxContainer" parent="Margin/RootColumn/HeaderPanel/HeaderPadding/HeaderRow"]
+layout_mode = 2
+
+[node name="DayLabel" type="Label" parent="Margin/RootColumn/HeaderPanel/HeaderPadding/HeaderRow/ClockBlock"]
+layout_mode = 2
+horizontal_alignment = 2
+text = "Day 1"
+
+[node name="ClockLabel" type="Label" parent="Margin/RootColumn/HeaderPanel/HeaderPadding/HeaderRow/ClockBlock"]
+layout_mode = 2
+horizontal_alignment = 2
+text = "06:00"
+
+[node name="BodyRow" type="HBoxContainer" parent="Margin/RootColumn"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="BabyPanel" type="PanelContainer" parent="Margin/RootColumn/BodyRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="BabyPadding" type="MarginContainer" parent="Margin/RootColumn/BodyRow/BabyPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 18
+
+[node name="BabyColumn" type="VBoxContainer" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 10
+
+[node name="BabySprite" type="TextureRect" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding/BabyColumn"]
+custom_minimum_size = Vector2(170, 170)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BabyFace" type="Label" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding/BabyColumn"]
+visible = false
+layout_mode = 2
+horizontal_alignment = 1
+text = "(^-^)"
+
+[node name="MoodLabel" type="Label" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding/BabyColumn"]
+layout_mode = 2
+horizontal_alignment = 1
+text = "Your child feels calm and cozy."
+
+[node name="HintLabel" type="Label" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding/BabyColumn"]
+layout_mode = 2
+autowrap_mode = 3
+horizontal_alignment = 1
+text = "Hint: Learn your child's needs through care."
+
+[node name="CauseLabel" type="Label" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding/BabyColumn"]
+layout_mode = 2
+autowrap_mode = 3
+horizontal_alignment = 1
+text = "Cause: Daily rhythms shape your child's mood."
+
+[node name="ActionRow" type="GridContainer" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding/BabyColumn"]
+layout_mode = 2
+columns = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+
+[node name="FeedButton" type="Button" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding/BabyColumn/ActionRow"]
+layout_mode = 2
+text = "Feed"
+
+[node name="PlayButton" type="Button" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding/BabyColumn/ActionRow"]
+layout_mode = 2
+text = "Play"
+
+[node name="ChangeButton" type="Button" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding/BabyColumn/ActionRow"]
+layout_mode = 2
+text = "Change Diaper"
+
+[node name="SleepButton" type="Button" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding/BabyColumn/ActionRow"]
+layout_mode = 2
+text = "Nap Time"
+
+[node name="SootheButton" type="Button" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding/BabyColumn/ActionRow"]
+layout_mode = 2
+text = "Soothe"
+
+[node name="ObserveButton" type="Button" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding/BabyColumn/ActionRow"]
+layout_mode = 2
+text = "Observe"
+
+[node name="BathButton" type="Button" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding/BabyColumn/ActionRow"]
+layout_mode = 2
+text = "Bath"
+
+[node name="OutingButton" type="Button" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding/BabyColumn/ActionRow"]
+layout_mode = 2
+text = "Outing"
+
+[node name="FeedingModeButton" type="Button" parent="Margin/RootColumn/BodyRow/BabyPanel/BabyPadding/BabyColumn/ActionRow"]
+layout_mode = 2
+text = "Feeding: Breast"
+
+[node name="StatsPanel" type="PanelContainer" parent="Margin/RootColumn/BodyRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="StatsPadding" type="MarginContainer" parent="Margin/RootColumn/BodyRow/StatsPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="StatsColumn" type="VBoxContainer" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="XPLabel" type="Label" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn"]
+layout_mode = 2
+text = "Care XP: 0"
+
+[node name="AgeLabel" type="Label" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn"]
+layout_mode = 2
+text = "Age: Day 1"
+
+[node name="ProgressLabel" type="Label" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn"]
+layout_mode = 2
+text = "Next hint unlock: 30 XP"
+
+[node name="FeedingModeLabel" type="Label" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn"]
+layout_mode = 2
+text = "Feeding mode: Breastfeeding"
+
+[node name="StageProgressLabel" type="Label" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn"]
+layout_mode = 2
+text = "Growth progress"
+
+[node name="StageProgressBar" type="ProgressBar" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn"]
+layout_mode = 2
+max_value = 100.0
+
+[node name="CalendarLabel" type="Label" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn"]
+layout_mode = 2
+text = "Calendar: Week 1, Day 1"
+
+[node name="NeedBars" type="VBoxContainer" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="HungerLabel" type="Label" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn/NeedBars"]
+layout_mode = 2
+text = "Hunger"
+
+[node name="HungerBar" type="ProgressBar" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn/NeedBars"]
+layout_mode = 2
+max_value = 100.0
+
+[node name="FunLabel" type="Label" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn/NeedBars"]
+layout_mode = 2
+text = "Boredom"
+
+[node name="FunBar" type="ProgressBar" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn/NeedBars"]
+layout_mode = 2
+max_value = 100.0
+
+[node name="DiaperLabel" type="Label" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn/NeedBars"]
+layout_mode = 2
+text = "Diaper"
+
+[node name="DiaperBar" type="ProgressBar" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn/NeedBars"]
+layout_mode = 2
+max_value = 100.0
+
+[node name="SleepLabel" type="Label" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn/NeedBars"]
+layout_mode = 2
+text = "Sleepiness"
+
+[node name="SleepBar" type="ProgressBar" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn/NeedBars"]
+layout_mode = 2
+max_value = 100.0
+
+[node name="StressLabel" type="Label" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn/NeedBars"]
+layout_mode = 2
+text = "Stress"
+
+[node name="StressBar" type="ProgressBar" parent="Margin/RootColumn/BodyRow/StatsPanel/StatsPadding/StatsColumn/NeedBars"]
+layout_mode = 2
+max_value = 100.0
+
+[node name="LogPanel" type="PanelContainer" parent="Margin/RootColumn"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LogPadding" type="MarginContainer" parent="Margin/RootColumn/LogPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 12
+
+[node name="LogLabel" type="Label" parent="Margin/RootColumn/LogPanel/LogPadding"]
+layout_mode = 2
+autowrap_mode = 3
+text = "Care log: Your day together begins."
+
+[node name="FooterRow" type="HBoxContainer" parent="Margin/RootColumn"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 12
+
+[node name="SaveButton" type="Button" parent="Margin/RootColumn/FooterRow"]
+layout_mode = 2
+text = "Save"
+
+[node name="LoadButton" type="Button" parent="Margin/RootColumn/FooterRow"]
+layout_mode = 2
+text = "Load"

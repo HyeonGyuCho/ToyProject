@@ -1,0 +1,13 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1776186905
+icon.svg::CompressedTexture2D::2061604677943906376::1776182200::1776182413::1::::<><><>0<>0<>ebcdf398a7b0e7480beb2110bc7d0a8b<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://assets/::1776183641
+baby_calm.svg::CompressedTexture2D::7595283105794996839::1776183416::1776183641::1::::<><><>0<>0<>78519de7bcfda866da50bf4d77ebdf2c<>res://.godot/imported/baby_calm.svg-1244cc29a26f6f362fd8eafcf6886335.ctex::
+baby_crying.svg::CompressedTexture2D::9055949927640348015::1776183416::1776183641::1::::<><><>0<>0<>28e701d31591e4e2b3a181cf672d24e9<>res://.godot/imported/baby_crying.svg-a9933f7638a15285aacead3c8c02deef.ctex::
+baby_fussy.svg::CompressedTexture2D::8014474573208501019::1776183416::1776183641::1::::<><><>0<>0<>245bc1e24696c51b2fcc824ca9321c42<>res://.godot/imported/baby_fussy.svg-db52293d8cbfdb5038a7c1d6ae44906d.ctex::
+::res://data/::1776184546
+game_data.json::JSON::-1::1776186670::0::1::::<><><>0<>0<><>::
+::res://scenes/::1776182200
+main.tscn::PackedScene::7292447021936297614::1776186692::0::1::::<><><>0<>0<><>::res://scripts/main.gd
+::res://scripts/::1776182413
+main.gd::GDScript::2898122271984851401::1776186864::0::1::::<>Control<><>0<>0<><>::

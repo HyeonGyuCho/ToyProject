@@ -1,0 +1,232 @@
+{
+  "simulation": {
+    "game_day_seconds": 45.0,
+    "target_days": 100
+  },
+  "feeding_modes": [
+    {
+      "id": "breastmilk",
+      "name": "Breastfeeding",
+      "feed_interval_modifier": 0.9,
+      "stress_relief_bonus": 1.5,
+      "xp_bonus": 1,
+      "note": "Feeds can come a bit more often, but comfort is strong."
+    },
+    {
+      "id": "formula",
+      "name": "Formula",
+      "feed_interval_modifier": 1.1,
+      "stress_relief_bonus": 0.5,
+      "xp_bonus": 0,
+      "note": "Feeds may be a bit more spaced out and predictable."
+    },
+    {
+      "id": "mixed",
+      "name": "Mixed Feeding",
+      "feed_interval_modifier": 1.0,
+      "stress_relief_bonus": 1.0,
+      "xp_bonus": 0,
+      "note": "A balanced approach between frequency and flexibility."
+    }
+  ],
+  "stages": [
+    {
+      "id": "newborn",
+      "name": "Newborn",
+      "day_start": 1,
+      "day_end": 30,
+      "care_focus": "Frequent feeding, diaper changes, and short sleep cycles.",
+      "routine": {
+        "feed_interval_hours": 2.5,
+        "diaper_interval_hours": 2.0,
+        "wake_window_hours": 1.5,
+        "play_interval_hours": 8.0
+      },
+      "need_growth": {
+        "hunger_rate": 20.0,
+        "diaper_rate": 24.0,
+        "sleep_rate": 28.0,
+        "boredom_rate": 4.0
+      },
+      "events": [
+        {
+          "id": "cluster_feeding",
+          "label": "A cluster-feeding spell is making hunger return earlier than usual.",
+          "hint": "feeding issue",
+          "stress_rate": 5.0,
+          "duration_hours": 4.0,
+          "action": "feed",
+          "weight": 3
+        },
+        {
+          "id": "day_night_confusion",
+          "label": "Day-night confusion is causing extra wakeups and fussiness.",
+          "hint": "sleep issue",
+          "stress_rate": 6.0,
+          "duration_hours": 5.0,
+          "action": "sleep",
+          "weight": 2
+        },
+        {
+          "id": "gassy_tummy",
+          "label": "Gas discomfort is building stress between feeds.",
+          "hint": "comfort issue",
+          "stress_rate": 5.0,
+          "duration_hours": 3.0,
+          "action": "soothe",
+          "weight": 3
+        },
+        {
+          "id": "missed_bath_reset",
+          "label": "A warm bath would help settle today's clingy mood.",
+          "hint": "bath issue",
+          "stress_rate": 4.0,
+          "duration_hours": 2.5,
+          "action": "bath",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "early_infant",
+      "name": "Early Infant",
+      "day_start": 31,
+      "day_end": 60,
+      "care_focus": "Still routine-heavy, but your baby starts noticing faces and voices more.",
+      "routine": {
+        "feed_interval_hours": 3.0,
+        "diaper_interval_hours": 2.5,
+        "wake_window_hours": 1.75,
+        "play_interval_hours": 5.5
+      },
+      "need_growth": {
+        "hunger_rate": 18.0,
+        "diaper_rate": 20.0,
+        "sleep_rate": 24.0,
+        "boredom_rate": 7.0
+      },
+      "events": [
+        {
+          "id": "growth_spurt",
+          "label": "A growth spurt is making feeds feel less satisfying.",
+          "hint": "feeding issue",
+          "stress_rate": 6.0,
+          "duration_hours": 5.0,
+          "action": "feed",
+          "weight": 3
+        },
+        {
+          "id": "overstimulated",
+          "label": "Too much stimulation is making it hard to settle.",
+          "hint": "sleep issue",
+          "stress_rate": 6.5,
+          "duration_hours": 4.0,
+          "action": "sleep",
+          "weight": 2
+        },
+        {
+          "id": "wants_contact",
+          "label": "Your baby wants calm face-to-face interaction and closeness.",
+          "hint": "connection issue",
+          "stress_rate": 5.5,
+          "duration_hours": 3.0,
+          "action": "play",
+          "weight": 2
+        },
+        {
+          "id": "bath_time_reset",
+          "label": "A gentle bath would help wash away a cranky stretch.",
+          "hint": "bath issue",
+          "stress_rate": 4.5,
+          "duration_hours": 2.5,
+          "action": "bath",
+          "weight": 1
+        },
+        {
+          "id": "first_outing_fuss",
+          "label": "A short stroller outing could calm restless energy.",
+          "hint": "outing issue",
+          "stress_rate": 4.5,
+          "duration_hours": 3.0,
+          "action": "outing",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "social_infant",
+      "name": "Social Infant",
+      "day_start": 61,
+      "day_end": 100,
+      "care_focus": "More social responses appear, and play matters more alongside sleep and feeding.",
+      "routine": {
+        "feed_interval_hours": 3.0,
+        "diaper_interval_hours": 3.0,
+        "wake_window_hours": 2.0,
+        "play_interval_hours": 3.5
+      },
+      "need_growth": {
+        "hunger_rate": 16.0,
+        "diaper_rate": 18.0,
+        "sleep_rate": 20.0,
+        "boredom_rate": 12.0
+      },
+      "events": [
+        {
+          "id": "teething_start",
+          "label": "Early teething discomfort is making everything feel harder.",
+          "hint": "comfort issue",
+          "stress_rate": 7.0,
+          "duration_hours": 4.0,
+          "action": "soothe",
+          "weight": 3
+        },
+        {
+          "id": "needs_tummy_time_break",
+          "label": "A short burst of play and movement is needed to reset the mood.",
+          "hint": "activity issue",
+          "stress_rate": 6.0,
+          "duration_hours": 3.5,
+          "action": "play",
+          "weight": 3
+        },
+        {
+          "id": "nap_fight",
+          "label": "An overtired nap fight is pushing stress higher than usual.",
+          "hint": "sleep issue",
+          "stress_rate": 7.5,
+          "duration_hours": 4.0,
+          "action": "sleep",
+          "weight": 2
+        },
+        {
+          "id": "vaccination_day",
+          "label": "Vaccination day soreness is making your baby extra sensitive.",
+          "hint": "recovery issue",
+          "stress_rate": 8.0,
+          "duration_hours": 5.0,
+          "action": "soothe",
+          "weight": 1
+        },
+        {
+          "id": "needs_fresh_air",
+          "label": "Fresh air and a change of scenery would help reset the mood.",
+          "hint": "outing issue",
+          "stress_rate": 5.0,
+          "duration_hours": 3.0,
+          "action": "outing",
+          "weight": 2
+        },
+        {
+          "id": "messy_evening",
+          "label": "An evening bath would help settle the body before sleep.",
+          "hint": "bath issue",
+          "stress_rate": 5.5,
+          "duration_hours": 3.0,
+          "action": "bath",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}
